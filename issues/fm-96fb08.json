@@ -1,0 +1,28 @@
+{
+  "id": "fm-96fb08",
+  "title": "Prefetch the SA sample before reading it in the locate walk",
+  "body": "FmIndex::resolve in src/index.rs reads samples.get() cold when a walk reaches a sampled row.",
+  "type": "task",
+  "status": "open",
+  "priority": 3,
+  "labels": [],
+  "parent": null,
+  "blocked_by": [],
+  "related": [],
+  "assignee": null,
+  "lease_expires": null,
+  "defer_until": null,
+  "created_at": "2026-12-07T00:54:52.943605138Z",
+  "updated_at": "2026-12-07T00:54:52.943605138Z",
+  "closed_at": null,
+  "close_reason": null,
+  "resolution": null,
+  "notes": [],
+  "stamps": {
+    "created": {
+      "commit": "none",
+      "branch": "main"
+    },
+    "closed": null
+  }
+}
