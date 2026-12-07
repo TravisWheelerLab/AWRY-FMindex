@@ -1,8 +1,4 @@
-//! FM-index for nucleotide and protein sequence.
-//!
-//! The BWT is stored in cache-line-sized blocks of strided bit-planes, the
-//! suffix array is built with `libsufr`, and batches of queries are searched
-//! in an interleaved loop that prefetches each query's next block.
+#![doc = include_str!("../README.md")]
 
 pub mod alphabet;
 pub mod block;

@@ -4,11 +4,16 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.88"
 license = "BSD-3-Clause"
-description = "FM-index for nucleotide and protein sequence with cache-line-sized rank blocks"
+description = "FM-index for nucleotide and protein sequence"
+readme = "README.md"
+repository = "https://github.com/TravisWheelerLab/AWRY-FMindex"
 
 [dependencies]
 rayon = "1.10"
 libsufr = { version = "=0.9.0", features = ["unstable"] }
+tempfile = "3"
+
+[dev-dependencies]
 tempfile = "3"
 
 [target.'cfg(target_os = "linux")'.dependencies]
