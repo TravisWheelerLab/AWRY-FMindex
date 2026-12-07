@@ -1,0 +1,28 @@
+{
+  "id": "fm-16ba04",
+  "title": "Runtime CPU dispatch with scalar fallback",
+  "body": "Without -C target-cpu=native, count_ones compiles to software popcount. Multiversion the outer search/locate loops with #[target_feature(enable = \"popcnt,bmi2\")] selected by is_x86_feature_detected!, so the #[inline(always)] kernels inline into each version. Check aarch64.",
+  "type": "feature",
+  "status": "open",
+  "priority": 2,
+  "labels": [],
+  "parent": null,
+  "blocked_by": [],
+  "related": [],
+  "assignee": null,
+  "lease_expires": null,
+  "defer_until": null,
+  "created_at": "2026-12-07T00:54:52.860109419Z",
+  "updated_at": "2026-12-07T00:54:52.860109419Z",
+  "closed_at": null,
+  "close_reason": null,
+  "resolution": null,
+  "notes": [],
+  "stamps": {
+    "created": {
+      "commit": "none",
+      "branch": "main"
+    },
+    "closed": null
+  }
+}
