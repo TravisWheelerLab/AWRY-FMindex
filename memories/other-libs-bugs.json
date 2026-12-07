@@ -1,0 +1,10 @@
+{
+  "slug": "other-libs-bugs",
+  "text": "Found 2026-12-06: AWRY 0.3.1 replaces lowercase with N (drops soft-masked sequence) and its multi-sequence locate hangs. AWFM C hit positions are off by +1 per preceding record. AWRY's k-mer table is built but never read in search.",
+  "created_at": "2026-12-07T00:55:04.351427071Z",
+  "updated_at": "2026-12-07T00:55:04.351427071Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
