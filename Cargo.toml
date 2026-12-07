@@ -1,0 +1,18 @@
+[package]
+name = "awry-fmindex"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+license = "BSD-3-Clause"
+description = "FM-index for nucleotide and protein sequence with cache-line-sized rank blocks"
+
+[dependencies]
+rayon = "1.10"
+libsufr = { version = "=0.9.0", features = ["unstable"] }
+tempfile = "3"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[profile.release]
+debug = 1
