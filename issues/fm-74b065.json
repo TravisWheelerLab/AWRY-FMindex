@@ -13,7 +13,7 @@
   "lease_expires": null,
   "defer_until": null,
   "created_at": "2026-12-07T00:54:52.778661327Z",
-  "updated_at": "2026-12-07T12:42:34.331179563Z",
+  "updated_at": "2026-12-07T14:15:19.795327735Z",
   "closed_at": null,
   "close_reason": null,
   "resolution": null,
@@ -24,6 +24,14 @@
       "author": "Travis/b84907ad",
       "text": "Option (2026-12-07): take over the existing `awry` crate from its author via `cargo owner --add`. On crates.io: 0.1.0-0.3.1, ~7.3k downloads, one dependent (`quad-fm` 0.1.0, requires ^0.3.1). First release here would be >= 0.4.0, so quad-fm is not moved onto it. Query code no longer uses AVX2 (only SSE prefetch + POPCNT), so 'Avx' no longer describes it; 'Window' (bit-sliced blocks) still does.",
       "commit": "none",
+      "branch": "main"
+    },
+    {
+      "id": "02826f8f",
+      "at": "2026-12-07T14:15:19.795326135Z",
+      "author": "Travis/b84907ad",
+      "text": "2026-12-07: Travis will ask the awry author about a handover; it may not happen. Until then the crate name is undecided.",
+      "commit": "3228166",
       "branch": "main"
     }
   ],
