@@ -1,0 +1,28 @@
+{
+  "id": "fm-74b065",
+  "title": "Decide repo and crate name",
+  "body": "Working name is AWRY-FMindex / awry-fmindex. 'awry' is already the UM lab's crate on crates.io. Travis decides. The file magic in src/io.rs (AWRYFMI) and the temp-dir prefix follow the name.",
+  "type": "decision",
+  "status": "open",
+  "priority": 1,
+  "labels": [],
+  "parent": null,
+  "blocked_by": [],
+  "related": [],
+  "assignee": null,
+  "lease_expires": null,
+  "defer_until": null,
+  "created_at": "2026-12-07T00:54:52.778661327Z",
+  "updated_at": "2026-12-07T00:54:52.778661327Z",
+  "closed_at": null,
+  "close_reason": null,
+  "resolution": null,
+  "notes": [],
+  "stamps": {
+    "created": {
+      "commit": "none",
+      "branch": "main"
+    },
+    "closed": null
+  }
+}
