@@ -1,0 +1,10 @@
+{
+  "slug": "boundary-symbol",
+  "text": "The sequence delimiter (%) and the sentinel are one boundary symbol in the BWT with no rank counter. A locate walk stops at a boundary row and looks its position up in a sorted row table (boundary_rows in src/index.rs). Queries cannot contain it, so no hit spans two sequences.",
+  "created_at": "2026-12-07T00:55:04.242403543Z",
+  "updated_at": "2026-12-07T00:55:04.242403543Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
