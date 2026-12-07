@@ -1,0 +1,28 @@
+{
+  "id": "fm-1a2e4b",
+  "title": "README",
+  "body": "Design, usage, and the hg38 comparison numbers (see memory hg38-comparison). Run the deslop skill before showing it.",
+  "type": "task",
+  "status": "open",
+  "priority": 2,
+  "labels": [],
+  "parent": null,
+  "blocked_by": [],
+  "related": [],
+  "assignee": null,
+  "lease_expires": null,
+  "defer_until": null,
+  "created_at": "2026-12-07T00:54:52.840133961Z",
+  "updated_at": "2026-12-07T00:54:52.840133961Z",
+  "closed_at": null,
+  "close_reason": null,
+  "resolution": null,
+  "notes": [],
+  "stamps": {
+    "created": {
+      "commit": "none",
+      "branch": "main"
+    },
+    "closed": null
+  }
+}
