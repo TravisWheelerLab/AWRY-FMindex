@@ -1,0 +1,28 @@
+{
+  "id": "fm-350004",
+  "title": "Decide how to depend on libsufr from_data",
+  "body": "The build uses libsufr 0.9 'unstable' feature (from_data) and a temp-dir .sufr round trip. Options: pin =0.9.0 and keep as is; stabilize from_data in sufr with contract validation; add a streamed/in-memory suffix array output to sufr. Travis owns sufr and decides. Until then, pin the dependency to =0.9.0.",
+  "type": "decision",
+  "status": "open",
+  "priority": 1,
+  "labels": [],
+  "parent": null,
+  "blocked_by": [],
+  "related": [],
+  "assignee": null,
+  "lease_expires": null,
+  "defer_until": null,
+  "created_at": "2026-12-07T00:54:52.800028621Z",
+  "updated_at": "2026-12-07T00:54:52.800028621Z",
+  "closed_at": null,
+  "close_reason": null,
+  "resolution": null,
+  "notes": [],
+  "stamps": {
+    "created": {
+      "commit": "none",
+      "branch": "main"
+    },
+    "closed": null
+  }
+}
