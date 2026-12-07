@@ -3,7 +3,7 @@
   "title": "First commit and GitHub repo under TravisWheelerLab",
   "body": "Nothing is committed. Show Travis the exact commit message before committing; run the deslop pass on it. Credit line: 'Implemented with assistance from Claude (<version>)', no Co-Authored-By. Do not create the GitHub repo without his go-ahead.",
   "type": "task",
-  "status": "open",
+  "status": "closed",
   "priority": 1,
   "labels": [],
   "parent": null,
@@ -13,16 +13,19 @@
   "lease_expires": null,
   "defer_until": null,
   "created_at": "2026-12-07T00:54:52.819733295Z",
-  "updated_at": "2026-12-07T00:54:52.819733295Z",
-  "closed_at": null,
-  "close_reason": null,
-  "resolution": null,
+  "updated_at": "2026-12-07T12:49:48.849247322Z",
+  "closed_at": "2026-12-07T12:49:48.849247322Z",
+  "close_reason": "Committed 3228166 and pushed to https://github.com/TravisWheelerLab/AWRY-FMindex (public), 2026-12-07.",
+  "resolution": "done",
   "notes": [],
   "stamps": {
     "created": {
       "commit": "none",
       "branch": "main"
     },
-    "closed": null
+    "closed": {
+      "commit": "3228166",
+      "branch": "main"
+    }
   }
 }
