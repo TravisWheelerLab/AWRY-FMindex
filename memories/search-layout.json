@@ -1,0 +1,10 @@
+{
+  "slug": "search-layout",
+  "text": "SA is sampled by row (row % rate == 0) and bit-packed. The k-mer table index has the query's last letter as the most significant digit, and stores u32 pairs when the text is under 4 Gb. Search and locate advance 16 at a time per thread with prefetch (INTERLEAVE, src/index.rs).",
+  "created_at": "2026-12-07T00:55:04.284773063Z",
+  "updated_at": "2026-12-07T00:55:04.284773063Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
