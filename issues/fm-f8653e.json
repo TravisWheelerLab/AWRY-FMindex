@@ -1,0 +1,28 @@
+{
+  "id": "fm-f8653e",
+  "title": "Document that the default k-mer length depends on text size",
+  "body": "BuildOptions::default() picks the longest k with sigma^k <= n/8, capped at 12 (nt) or 5 (aa).",
+  "type": "task",
+  "status": "open",
+  "priority": 3,
+  "labels": [],
+  "parent": null,
+  "blocked_by": [],
+  "related": [],
+  "assignee": null,
+  "lease_expires": null,
+  "defer_until": null,
+  "created_at": "2026-12-07T00:54:53.029842408Z",
+  "updated_at": "2026-12-07T00:54:53.029842408Z",
+  "closed_at": null,
+  "close_reason": null,
+  "resolution": null,
+  "notes": [],
+  "stamps": {
+    "created": {
+      "commit": "none",
+      "branch": "main"
+    },
+    "closed": null
+  }
+}
