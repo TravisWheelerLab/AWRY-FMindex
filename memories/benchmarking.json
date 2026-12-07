@@ -1,0 +1,10 @@
+{
+  "slug": "benchmarking",
+  "text": "Run timing under `numactl --cpunodebind=0 --membind=0` and build with `RUSTFLAGS=\"-C target-cpu=native\"`. The machine is dual-socket and shared; check `uptime` and repeat. Verify huge pages with AnonHugePages in /proc/PID/smaps_rollup. Layout microbenchmark: examples/rank_layouts.rs. Genome run: examples/genome_bench.rs /data/genomes/hg38.fa.",
+  "created_at": "2026-12-07T00:54:53.059423722Z",
+  "updated_at": "2026-12-07T00:54:53.059423722Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
