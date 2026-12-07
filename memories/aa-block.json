@@ -1,0 +1,10 @@
+{
+  "slug": "aa-block",
+  "text": "Protein block (src/block.rs): 192 B, 192 positions, 5 planes plus twenty-one 24-bit counters, 8 bits/residue. Symbols are the letters of ACDEFGHIKLMNPQRSTVWXY in order (X = 19 is the ambiguity letter), boundary = 21.",
+  "created_at": "2026-12-07T00:55:04.218805063Z",
+  "updated_at": "2026-12-07T00:55:04.218805063Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
