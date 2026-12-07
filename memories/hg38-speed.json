@@ -1,0 +1,10 @@
+{
+  "slug": "hg38-speed",
+  "text": "hg38, 1M 50-mers, rate 8, k=12, one NUMA node, best of 3, 2026-12-06. Count ns/query, 1 thread batch: new 579, AWFM C 2691 (2217 with huge pages forced), AWRY 6706. 96 threads: 13.6 / 46.1 / 77.0. Locate ns/hit, 1 thread batch: new 222, AWFM 827. All agree on 24,179,657 occurrences.",
+  "created_at": "2026-12-07T00:55:04.30602409Z",
+  "updated_at": "2026-12-07T00:55:04.30602409Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
