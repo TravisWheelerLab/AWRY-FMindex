@@ -1,0 +1,10 @@
+{
+  "slug": "huge-pages",
+  "text": "BWT blocks are allocated uninitialized, given madvise(MADV_HUGEPAGE) on a page-aligned range, then zeroed in parallel (zeroed_blocks, src/bwt.rs). alloc_zeroed with 64-byte alignment touches every page first and leaves 0 kB of huge pages. Huge pages roughly halve rank latency at 2^32 symbols.",
+  "created_at": "2026-12-07T00:55:04.262974352Z",
+  "updated_at": "2026-12-07T00:55:04.262974352Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
