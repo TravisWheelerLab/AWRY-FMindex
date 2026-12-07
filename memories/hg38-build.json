@@ -1,0 +1,10 @@
+{
+  "slug": "hg38-build",
+  "text": "hg38 build, single runs, 2026-12-06: new 64.5 s and 17.7 GB peak; AWFM C 11.5 min and 33 GB; AWRY about 19 min and 44 GB. Index: new 3.34 GB in memory, the others 3.88 GB files. Drivers, logs and saved indexes are in ../compare; reference clones in ../refs.",
+  "created_at": "2026-12-07T00:55:04.328997189Z",
+  "updated_at": "2026-12-07T00:55:04.328997189Z",
+  "stamp": {
+    "commit": "none",
+    "branch": "main"
+  }
+}
