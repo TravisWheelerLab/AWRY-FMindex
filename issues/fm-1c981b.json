@@ -1,0 +1,28 @@
+{
+  "id": "fm-1c981b",
+  "title": "Lower build memory in from_records",
+  "body": "Records, symbols, and the libsufr text are all held at once, and sanitizing is serial. hg38 peaks at 17.7 GB.",
+  "type": "task",
+  "status": "open",
+  "priority": 3,
+  "labels": [],
+  "parent": null,
+  "blocked_by": [],
+  "related": [],
+  "assignee": null,
+  "lease_expires": null,
+  "defer_until": null,
+  "created_at": "2026-12-07T00:54:52.964436814Z",
+  "updated_at": "2026-12-07T00:54:52.964436814Z",
+  "closed_at": null,
+  "close_reason": null,
+  "resolution": null,
+  "notes": [],
+  "stamps": {
+    "created": {
+      "commit": "none",
+      "branch": "main"
+    },
+    "closed": null
+  }
+}
